@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Баня на Пушкина - Премиум эко-релакс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Прелоадер -->
+    <div class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <span class="logo-gradient">Баня на Пушкина</span>
+            </div>
+            <div class="preloader-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">0%</div>
+            </div>
+            <div class="preloader-status">Загрузка премиум-сайта...</div>
+        </div>
+    </div>
+
+    <!-- Главная секция -->
+    <section class="hero" id="hero">
+        <div class="hero-gradient"></div>
+        
+        <!-- Навигация -->
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="navbar-logo">
+                    <span class="logo-icon"><i class="fas fa-fire-alt"></i></span>
+                    <span class="logo-text">БАНЯ<br>НА ПУШКИНА</span>
+                </div>
+                <ul class="navbar-menu">
+                    <li><a href="#hero" class="nav-link active">Главная</a></li>
+                    <li><a href="#about" class="nav-link">О бане</a></li>
+                    <li><a href="#awards" class="nav-link">Награды</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+                <div class="navbar-booking">
+                    <button class="btn-book">Забронировать</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Главный контент -->
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-text">AWARD WINNER 2026</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">ЭЛИТНАЯ БАНЯ</span>
+                    <span class="title-line">НА ПУШКИНА</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Премиум пространство для релаксации<br>
+                    и восстановления в центре города
+                </p>
+                <div class="hero-cta">
+                    <button class="btn-cta-primary">ЭКСКЛЮЗИВНЫЙ ДОСТУП</button>
+                    <button class="btn-cta-secondary">ВИРТУАЛЬНЫЙ ТУР</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Удовлетворённость</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Наград</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Премиум-сервис</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-container">
+                    <div class="hero-image">
+                        <!-- Изображение бани с контровым светом -->
+                        <img src="images/hero-bath.jpg" alt="Премиум баня на Пушкина" class="hero-bath-image">
+                        <div class="image-overlay">
+                            <div class="overlay-text">БАНЯ ПРЕМИУМ КЛАССА</div>
+                        </div>
+                    </div>
+                    <div class="hero-image-glow"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Скролл индикатор -->
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <div class="scroll-text">ПРОДОЛЖИТЬ</div>
+        </div>
+    </section>
+
+    <!-- Секция "О бане" -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">PREMIUM EXPERIENCE</div>
+                <h2 class="section-title">Идеальное пространство для релакса</h2>
+                <p class="section-description">
+                    Уникальная концепция бани, сочетающая традиции и современные технологии 
+                    для максимального комфорта и восстановления.
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3>Контроль влажности</h3>
+                        <p>Интеллектуальная система поддержания оптимального микроклимата</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <h3>Температурный режим</h3>
+                        <p>Точное управление температурой для разных программ парения</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Эко-материалы</h3>
+                        <p>Использование натуральной древесины и безопасных материалов</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Аромотерапия</h3>
+                        <p>Индивидуальный подбор эфирных масел для каждого гостя</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="images/interior.jpg" alt="Интерьер премиум бани" class="interior-image">
+                        <div class="image-frame-overlay">
+                            <div class="frame-text">ЭЛИТНЫЙ ИНТЕРЬЕР</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция наград -->
+    <section class="awards" id="awards">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">AWARDS & RECOGNITION</div>
+                <h2 class="section-title">Признание качества</h2>
+                <p class="section-description">
+                    Наши достижения подтверждают премиальное качество услуг и безупречный сервис.
+                </p>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-badge">
+                        <div class="badge-rank">1</div>
+                        <div class="badge-text">МЕСТО</div>
+                    </div>
+                    <h3>Лучшая баня 2026</h3>
+                    <p>Премия "Золотой пар" в категории премиум</p>
+                    <div class="award-meta">Международная ассоциация SPA</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-badge">
+                        <div class="badge-rank">TOP</div>
+                        <div class="badge-text">РЕЙТИНГ</div>
+                    </div>
+                    <h3>Экологичный дизайн</h3>
+                    <p>Сертификат экологической безопасности</p>
+                    <div class="award-meta">EcoDesign Awards 2025</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-badge">
+                        <div class="badge-rank">5★</div>
+                        <div class="badge-text">РЕЙТИНГ</div>
+                    </div>
+                    <h3>Премиум сервис</h3>
+                    <p>Высшая оценка клиентского обслуживания</p>
+                    <div class="award-meta">Premium Service Awards</div>
+                </div>
+                <div class="award-card">
+                    <div class="award-badge">
+                        <div class="badge-rank">GOLD</div>
+                        <div class="badge-text">НАГРАДА</div>
+                    </div>
+                    <h3>Инновации в SPA</h3>
+                    <p>За внедрение технологий умной бани</p>
+                    <div class="award-meta">Wellness Innovation Summit</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Секция контактов -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="contact-title">Забронируйте<br>свой визит</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Адрес</h4>
+                                <p>ул. Пушкина, 42<br>Москва, Россия</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Телефон</h4>
+                                <p>+7 (495) 123-45-67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Часы работы</h4>
+                                <p>Ежедневно: 10:00 - 23:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" placeholder="Дата визита" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" placeholder="Время" required>
+                        </div>
+                        <button type="submit" class="btn-submit">ЗАБРОНИРОВАТЬ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <div class="logo-icon"><i class="fas fa-fire-alt"></i></div>
+                <div class="logo-text">БАНЯ НА ПУШКИНА</div>
+            </div>
+            <div class="footer-links">
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Условия использования</a>
+                <a href="#">Карта сайта</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="footer-copyright">
+                © 2026 Баня на Пушкина. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="js/main.js"></script>
+</body>
+</html>
